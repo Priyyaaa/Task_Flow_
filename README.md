@@ -2,19 +2,18 @@
 
 A full-stack Team Task Manager built with the **MERN stack** (MongoDB, Express, React, Node.js) featuring JWT authentication, role-based access control, project & task management, and a beautiful dashboard.
 
-![TaskFlow](https://img.shields.io/badge/Stack-MERN-blue) ![Auth](https://img.shields.io/badge/Auth-JWT-green) ![CSS](https://img.shields.io/badge/CSS-Tailwind_v3-purple)
 
 ---
 
 ## Features
 
-- **Authentication** — Signup, Login with JWT tokens and bcrypt password hashing
-- **Role-Based Access** — Admin (full control) and Member (view/update assigned tasks)
-- **Project Management** — Create projects, add/remove team members
-- **Task Management** — Create tasks with status (To Do / In Progress / Done), priority, due date, and assignee
-- **Dashboard** — Real-time statistics with stat cards, progress bars, and recent tasks
-- **Kanban Board** — Visual task board with drag-free status updates
-- **Responsive UI** — Modern glassmorphism design with dark sidebar, works on mobile
+- **Authentication** - Signup, Login with JWT tokens and bcrypt password hashing
+- **Role-Based Access** - Admin (full control) and Member (view/update assigned tasks)
+- **Project Management** - Create projects, add/remove team members
+- **Task Management** - Create tasks with status (To Do / In Progress / Done), priority, due date, and assignee
+- **Dashboard** - Real-time statistics with stat cards, progress bars, and recent tasks
+- **Kanban Board** - Visual task board with drag-free status updates
+- **Responsive UI** - Modern glassmorphism design with dark sidebar, works on mobile
 
 ---
 
