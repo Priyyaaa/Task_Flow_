@@ -1,4 +1,4 @@
-# TaskFlow — Team Task Manager
+# TaskFlow - Team Task Manager
 
 A full-stack Team Task Manager built with the **MERN stack** (MongoDB, Express, React, Node.js) featuring JWT authentication, role-based access control, project & task management, and a beautiful dashboard.
 
