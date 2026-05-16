@@ -2,6 +2,7 @@
 
 A full-stack Team Task Manager built with the **MERN stack** (MongoDB, Express, React, Node.js) featuring JWT authentication, role-based access control, project & task management, and a beautiful dashboard.
 
+Live URL : https://full-stack-task-management-production-0d5b.up.railway.app/
 
 ---
 
