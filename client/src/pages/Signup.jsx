@@ -48,7 +48,7 @@ export default function Signup() {
               <span className="text-3xl font-extrabold tracking-tight">TaskFlow</span>
             </div>
             <h1 className="text-5xl xl:text-6xl font-extrabold leading-[1.1] mb-6 tracking-tight">
-              complete task <br /><span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-brand-400">faster together.</span>
+              Complete tasks <br /><span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-brand-400">faster together.</span>
             </h1>
             <p className="text-xl text-surface-300 font-medium max-w-lg leading-relaxed">
               Join modern teams who use TaskFlow to manage complex workflows with simplicity.
